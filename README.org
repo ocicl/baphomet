@@ -1,0 +1,9 @@
+* baphomet
+
+Extensible definition forms and other tools to support the packages-as-types convention.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/thephoeron/baphomet.git            |
+| commit  | 0000000                                                    |
+| systems | baphomet                                                  |
+|---------+------------------------------------------------------------|
