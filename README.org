@@ -4,6 +4,6 @@ Extensible definition forms and other tools to support the packages-as-types con
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/thephoeron/baphomet.git            |
-| commit  | 0000000                                                    |
+| commit  | 92c55ec                                                    |
 | systems | baphomet                                                  |
 |---------+------------------------------------------------------------|
